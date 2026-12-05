@@ -15,20 +15,28 @@ export const container = style({
 
 export const list = style({
   display: 'grid',
-  gap: 12,
+  gap: '16px 20px',
   gridTemplateColumns: 'repeat(auto-fit, minmax(380px, 1fr))',
 });
 
 export const card_link = style({
   height: '100%',
-  transition: 'background-color 0.3s',
   display: 'grid',
   gridTemplateRows: 'subgrid',
   gridTemplateColumns: 'auto 1fr',
   gridRow: 'span 3',
   gap: 4,
   border: `1px solid ${color.fg}`,
+  borderRadius: 2,
   backgroundColor: `${color.bg}e9`,
+
+  boxShadow: `6px 6px ${color.g1}`,
+  transition: `
+    background-color 0.3s,
+    transform  0.4s ${easing.out_expo.cubic_bezier},
+    box-shadow 0.4s ${easing.out_expo.cubic_bezier}
+    !important
+  `, // base.css applies color transition
 
   position: 'relative',
   '::before': {
@@ -44,6 +52,14 @@ export const card_link = style({
     transition: `width .3s ${easing.out_circ.cubic_bezier}`,
   },
   '@media': {
+    '(hover: hover) and (prefers-reduced-motion: no-preference)': {
+      selectors: {
+        '&:not(:active):hover': {
+          transform: 'translate(1px, 1px)',
+          boxShadow: `5px 5px ${color.g1}`,
+        },
+      },
+    },
     '(hover: hover)': {
       ':hover': {
         color: color.bg,
@@ -54,6 +70,10 @@ export const card_link = style({
         },
       },
     },
+  },
+  ':active': {
+    transform: 'translate(2px, 2px)',
+    boxShadow: `4px 4px ${color.g1}`,
   },
 });
 
@@ -79,6 +99,7 @@ export const card_date = style({
   marginBlock: 'auto',
   borderRadius: 2,
   whiteSpace: 'nowrap',
+  fontSize: '0.9em',
   color: color.bg,
   backgroundColor: color.fg,
 });
@@ -91,6 +112,7 @@ export const card_description = style({
   // virtual marginTop of `tagcontainer_wrapper`
   // give padding to `description` to maximize interaction area of <Link>
   paddingBottom: 8,
+  fontSize: '0.9em',
 });
 
 export const card_tag_container = style({
@@ -103,6 +125,6 @@ export const card_tag = style({
   padding: '2px 4px',
   height: 'fit-content',
   fontSize: '0.8em',
-  border: `2px solid ${color.fg}`,
+  border: `1px solid ${color.fg}`,
   borderRadius: 2,
 });
