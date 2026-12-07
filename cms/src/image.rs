@@ -43,6 +43,9 @@ pub(super) async fn read_image_file(
     [0x52, 0x49, 0x46, 0x46, _, _, _, _, 0x57, 0x45, 0x42, 0x50] => "image/webp",
     // b"ftyp", b"avif"
     [_, _, _, _, 0x66, 0x74, 0x79, 0x70, 0x61, 0x76, 0x69, 0x66] => "image/avif",
+    // this does not skip XML comments etc
+    // trim unnecessary parts in order to reduce file size!
+    [b'<', b's', b'v', b'g', ..] => "image/svg+xml",
     _ => {
       return Err((
         ImageError::UnsupportedMediaType,
