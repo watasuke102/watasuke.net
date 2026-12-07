@@ -417,13 +417,13 @@ I participated in CAPCOM Hackathon at Osaka, and developed a game using Unity.
 宇部高専の1年生が受講する授業「リサーチワークショップ」において、「学生向け事業のすゝめ」というタイトルで発表を行いました。セキュリティ・キャンプや未踏ジュニアなどを紹介し、応募の際に心がけると良いことを説明しました。
 
 - [発表スライド](/slides#introducing-programs-for-students)
-- [学生向け事業 (Cosense)](https://scrapbox.io/watasuke/%E5%AD%A6%E7%94%9F%E5%90%91%E3%81%91%E4%BA%8B%E6%A5%AD)
+- [学生向け事業](https://pkm.watasuke.net/notes/%E5%AD%A6%E7%94%9F%E5%90%91%E3%81%91%E4%BA%8B%E6%A5%AD)
 `
           : `
 I talked titled "学生向け事業のすゝめ" (Invitation of students-targeted project) at class "Research Workshop", which is for 1st grade students of NITUC. I introduced projects such as Security Camp and Mitou Junior, and descibed what to keep in mind when applying for them.
           
 - [Presentation slides](/slides#introducing-programs-for-students)
-- [高専からの編入学について (Cosense)](https://scrapbox.io/watasuke/%E9%AB%98%E5%B0%82%E3%81%8B%E3%82%89%E3%81%AE%E7%B7%A8%E5%85%A5%E5%AD%A6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+- [学生向け事業](https://pkm.watasuke.net/notes/%E5%AD%A6%E7%94%9F%E5%90%91%E3%81%91%E4%BA%8B%E6%A5%AD)
           `,
       },
       {
@@ -448,7 +448,7 @@ I talked titled "学生向け事業のすゝめ" (Invitation of students-targete
 - [スライド「進学は情報収集が9割」（1年生用）](/slides#information-gathering-for-further-education-first-year)
 - [スライド「進学は情報収集が9割」（2年生用）](/slides#information-gathering-for-further-education-second-year)
 - [スライド「受験対策まとめ」（3年生用）](/slides#exam-preparation-summary)
-- [高専からの編入学について (Cosense)](https://scrapbox.io/watasuke/%E9%AB%98%E5%B0%82%E3%81%8B%E3%82%89%E3%81%AE%E7%B7%A8%E5%85%A5%E5%AD%A6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+- [高専からの編入学について](https://pkm.watasuke.net/notes/%E9%AB%98%E5%B0%82%E3%81%8B%E3%82%89%E3%81%AE%E7%B7%A8%E5%85%A5%E5%AD%A6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 `
           : `
 I talked about going to university from Kosen for 1st to 3rd grade students of NITUC. For 1st and 2nd grade students, I talked titled "進学は情報収集が9割" (90% of going to university is information gathering), giving advice about general career paths. For 3rd grade students, I talked titled "受験対策まとめ" (Summary of exam preparation), giving advice about study for the entrance exam and TOEIC preparation.
@@ -456,7 +456,7 @@ I talked about going to university from Kosen for 1st to 3rd grade students of N
 - [Slides "進学は情報収集が9割" (for 1st grade)](/slides#information-gathering-for-further-education-first-year)
 - [Slides "進学は情報収集が9割" (for 2nd grade)](/slides#information-gathering-for-further-education-second-year)
 - [Slides "受験対策まとめ" (for 3rd grade)](/slides#exam-preparation-summary)
-- [高専からの編入学について (Cosense)](https://scrapbox.io/watasuke/%E9%AB%98%E5%B0%82%E3%81%8B%E3%82%89%E3%81%AE%E7%B7%A8%E5%85%A5%E5%AD%A6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+- [高専からの編入学について](https://pkm.watasuke.net/notes/%E9%AB%98%E5%B0%82%E3%81%8B%E3%82%89%E3%81%AE%E7%B7%A8%E5%85%A5%E5%AD%A6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
           `,
       },
       {
@@ -677,7 +677,7 @@ I talked what I do with my home server in the event "UNTIL. LT #0x09", held by t
         category: 'Talk',
         title: 'Kernel/VM探検隊＠つくば No3',
         subtitle:
-          (ja ? '発表' : 'Preseitation') +
+          (ja ? '発表' : 'Presentation') +
           ' "FPGA でレンダリングを行うWayland コンポジタ"',
         body: ja
           ? `
@@ -687,7 +687,7 @@ I talked what I do with my home server in the event "UNTIL. LT #0x09", held by t
 - [発表の様子 (YouTube)](https://www.youtube.com/live/U6YqSfRKIRs?si=5hnqmJwmceV0qbIZ&t=620)
 `
           : `
-I talked what I do with my home server in the event "UNTIL. LT #0x09", held by the information technology community of University of Tsukuba.
+I talked about Wayland compositor that renders by FPGA at Kernel/VM @ Tsukuba No3.
 
 - [Slides](/slides#wayland-compositor-rendering-with-fpga)
 - [Presentation Video (YouTube)](https://www.youtube.com/live/U6YqSfRKIRs?si=5hnqmJwmceV0qbIZ&t=620)
@@ -722,7 +722,7 @@ I participated in the open campus of University of Tsukuba (college of Media Art
         },
         category: 'Talk',
         title: 'UNTIL. LT #0x0A',
-        subtitle: (ja ? '発表' : 'Preseitation') + ' "seL4 Walkthrough"',
+        subtitle: (ja ? '発表' : 'Presentation') + ' "seL4 Walkthrough"',
         body: ja
           ? `
 筑波大学の情報系技術者コミュニティが開催するイベント 「UNTIL. LT #0x0A」 にて、「seL4 Walkthrough」というタイトルで発表を行いました。
@@ -734,6 +734,30 @@ I talked what I do with my home server in the event "UNTIL. LT #0x0A", held by t
 
 [Slides](/slides#sel4-walkthrough)
 `,
+      },
+      {
+        period: {
+          kind: 'day',
+          date: {month: 6, day: 27},
+        },
+        category: 'Talk',
+        title: ja ? 'CHI 勉強会 2026' : 'CHI Study Seminar 2026',
+        subtitle: '52. XR Selection',
+        body: ja
+          ? `
+参加者同士で協力してCHI 2026の全論文を紹介する勉強会において、 "52. XR Selection" セクションを担当しました。
+`
+          : `
+I was in charge of the "52. XR Selection" section at the study seminar where participants collaboratively introduce all the papers presented at CHI 2026.
+`,
+      },
+      {
+        // initial commit
+        period: {kind: 'doing', begin: {month: 6, day: 28}},
+        category: 'Work',
+        title: 'yabe',
+        subtitle: ja ? 'xR作業環境システム' : 'xR Spatial Workspace System',
+        key: 'yabe',
       },
       {
         period: {
@@ -755,10 +779,10 @@ I talked what I do with my home server in the event "UNTIL. LT #0x0A", held by t
         },
         category: 'Talk',
         title: ja
-          ? '宇部高専 リサーチワークショップ (2025)'
-          : 'NITUC Research Workshop (2025)',
+          ? '宇部高専 リサーチワークショップ (2026)'
+          : 'NITUC Research Workshop (2026)',
         subtitle:
-          (ja ? '発表' : 'Preseitation') +
+          (ja ? '発表' : 'Presentation') +
           ' "1年生から始める！進路探索と課外活動のすすめ"',
         body: ja
           ? `
@@ -779,7 +803,7 @@ I talked titled "1年生から始める！進路探索と課外活動のすす�
         },
         category: 'Talk',
         title: 're:master-LT #1',
-        subtitle: (ja ? '発表' : 'Preseitation') + ' "情報デザインⅡの話2"',
+        subtitle: (ja ? '発表' : 'Presentation') + ' "情報デザインⅡの話2"',
         body: ja
           ? `
 筑波大学の学生によるLTイベント「re:master-LT #1」にて、「情報デザインⅡの話2」というタイトルで発表を行いました。
@@ -790,6 +814,60 @@ I talked titled "1年生から始める！進路探索と課外活動のすす�
 I talked titled "情報デザインⅡの話2" (Talk about Information Design II 2) at the LT event "re:master-LT #1" by students in University of Tsukuba.
           
 [Slides](/slides#about-information-design-two-part-two)
+          `,
+      },
+      {
+        period: {
+          kind: 'day',
+          date: {month: 10, day: 3},
+        },
+        category: 'Event',
+        title: ja
+          ? 'セキュリティ・キャンプ 2026 ミニ（鹿児島開催）'
+          : 'Security Camp 2026 Mini@Kagoshima',
+        subtitle: ja
+          ? '講義「WebAssembly入門」'
+          : 'Lecture "Introduction to WebAssembly"',
+        body: ja
+          ? `
+「WebAssembly入門」と題して講義を行いました。WebAssemblyのテキスト形式を書いて、仕様書を読んで、Wasmで画像を加工する、といった一連の流れを体験できる講義を設計しました。
+
+- [講義資料](https://github.com/watasuke102/seccamp26mini-kagosima-wasm)
+- [スライド](/slides#introduction-to-webassembly)
+`
+          : `
+I gave a lecture named "Introduction to WebAssembly". I designed it so that participants could go through the process of writing WebAssembly text format, reading the specification, and processing images with Wasm.
+
+- [Lecture material](https://github.com/watasuke102/seccamp26mini-kagosima-wasm)
+- [Slides](/slides#introduction-to-webassembly)
+`,
+      },
+      {
+        period: {
+          kind: 'day',
+          date: {month: 11, day: 29},
+        },
+        category: 'Talk',
+        title: ja
+          ? 'U-22 プログラミング・コンテスト 2026 最終審査会'
+          : 'U-22 Programming Contest 2026 Final Review',
+        subtitle:
+          (ja ? '発表' : 'Presentation') +
+          ' "yabe: An Integrated xR Working Environment"',
+        body: ja
+          ? `
+xR作業環境システム "yabe" について発表を行いました。本システムは**経済産業大臣賞（アイデア）** を受賞しました。
+
+- [スライド](/slides#u22-2026-yabe)
+- [発表の様子 (YouTube)](https://www.youtube.com/live/p8jowGeMM4c?si=huOoOEji5rpop2l4&t=8575)
+- [公式の結果ページ](https://u22procon.com/result/)
+`
+          : `
+I talked about xR Spatial Workspace System "yabe". This system received **Minister of Economy, Trade and Industry Award (Idea)**.
+          
+- [Slides](/slides#u22-2026-yabe)
+- [Presentation Video (YouTube)](https://www.youtube.com/live/p8jowGeMM4c?si=huOoOEji5rpop2l4&t=8575)
+- [Official Result Page](https://u22procon.com/result/)
           `,
       },
     ],

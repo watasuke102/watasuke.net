@@ -6,6 +6,7 @@
 // This software is released under the MIT or MIT SUSHI-WARE License.
 export const WorkCategoryArray = [
   'Pickup',
+  'Env',
   'Website',
   'Web App',
   'Tool',
@@ -72,6 +73,39 @@ Previously I used Strapi as a CMS to manage blog articles, but I migrated to my 
 ![blog article editor](/works/watasuke.net/editor.jpg)
 
 [GitHub](https://github.com/watasuke102/watasuke.net)
+`,
+    ),
+  },
+  yabe: {
+    title: () => 'yabe',
+    category: ['Pickup', 'Env'],
+    img: '/works/yabe.jpg',
+    tags: [
+      {kind: 'lang', name: 'C++'},
+      {kind: 'lang', name: 'C#'},
+      {kind: 'lang', name: 'Kotlin'},
+      {kind: 'fw/lib', name: 'Wayland'},
+      {kind: 'fw/lib', name: 'OpenGL'},
+      {kind: 'tool', name: 'Unity'},
+    ],
+    desc_md: ja_en(
+      `
+Linuxバイナリである2D/3DアプリをxRデバイス上で起動して、それらをxR空間へ配置することを可能にするシステムです。OpenXRに対応したAndroidベースのHMD（XREAL AURAおよびMeta Quest等）、ならびにXREAL Beam ProにXREALグラスを接続した環境にて動作します。
+
+xRデバイス上で直接ソフトウェアを起動できるため、パソコンのセットアップや持ち運びを行わずとも、xRデバイスにアプリを入れるだけで使えることが特徴です。
+
+本システムはU-22プログラミング・コンテスト2026にて**経済産業大臣賞（アイデア）** を受賞しました。
+
+[Webサイト](https://yabe-org.github.io)
+`,
+      `
+yabe is a system that allows users to launch 2D/3D apps (Linux binaries) on xR devices and place them in xR space. It runs on xR devices that support OpenXR and run an Android-based OS (e.g., XREAL AURA, Meta Quest), or XREAL Beam Pro with any XREAL glasses.
+
+Its key feature is that it can be used just by installing apps on xR devices. Carrying or setting up a PC is not required because software runs directly on xR devices.
+
+This system received **the Minister of Economy, Trade and Industry Award (Idea)** at the U-22 Programming Contest 2026.
+
+[Website](https://yabe-org.github.io)
 `,
     ),
   },
@@ -165,74 +199,6 @@ The scene of executing code in the playground:
 `,
     ),
   },
-  yaza: {
-    title: () => 'yaza',
-    category: ['Other'],
-    img: '/works/yaza.jpg',
-    tags: [
-      {kind: 'lang', name: 'C++'},
-      {kind: 'lang', name: 'C#'},
-      {kind: 'fw/lib', name: 'OpenGL'},
-      {kind: 'fw/lib', name: 'Wayland'},
-      {kind: 'tool', name: 'Unity'},
-    ],
-    desc_md: ja_en(
-      `
-![yazaのスクリーンショット](/works/yaza.jpg)
-
-XRREAL Air 2用のwindowing systemです。termux等で起動した2D/3DアプリケーションをXREAL Air 2によって仮想空間上に表示し、自由に配置できます。
-
-高専の卒業研究として開発しました。未踏アドバンスト事業で開発したZwinのプロトコルを利用しています。
-
-コンポジタはC++およびWaylandを用いて開発しました。コンポジタはアプリケーションからテクスチャや頂点情報を受け取り、zwin-projectのライブラリであるzen-remoteを用いてディスプレイシステムへそれらを転送します。ディスプレイシステムはUnityおよびNRSDKで開発されており、C++およびOpenGLを用いて開発したプラグインをC#で読み込んでウィンドウなどの描画を行います。
-
-- [コンポジタ 'yaza' のGitHubリポジトリ](https://github.com/watasuke102/yaza)
-- [ディスプレイシステム 'zen-mirror-xreal' のGitHubリポジトリ](https://github.com/watasuke102/zen-mirror-xreal)
-`,
-      `
-A windowing system for XRREAL Air 2. It makes possible to display 2D/3D applications in the virtual space created by XREAL Air 2, and place them freely.
-
-I developed it as my graduation research at Kosen. It uses the protocol developed in Zwin, which was developed in Mitou Advanced.
-
-I developed the compositor with C++ and Wayland. The compositor receives information such as textures and vertex data from applications, and transfers them to the display system using zen-remote, a library of zwin-project. I developed the display system with Unity and NRSDK. Information such as window is drawn by a plugin, which is developed with C++ and OpenGL and is loaded by C#.
-
-- [GitHub repository of the compositor 'yaza'](https://github.com/watasuke102/yaza)
-- [GitHub repository of the display system 'zen-mirror-xreal'](https://github.com/watasuke102/zen-mirror-xreal)
-      `,
-    ),
-  },
-  zwin: {
-    title: () => 'Zwin : XR windowing system',
-    category: ['Pickup', 'Other'],
-    img: '/works/zwin-zen.jpg',
-    tags: [
-      {kind: 'lang', name: 'C'},
-      {kind: 'fw/lib', name: 'Wayland'},
-      {kind: 'fw/lib', name: 'OpenGL'},
-    ],
-    desc_md: ja_en(
-      `
-![Zwinのスクリーンショット](/works/zwin-zen.jpg)
-
-Linux上で動作する、Waylandを用いたXR向けwindowing systemです。VR HMDを用いて、仮想空間に2Dウィンドウを配置したり、3Dアプリケーションを動かしたりすることが出来ます。
-
-2022年度の未踏アドバンスト事業に採択されました。主に2Dデスクトップ環境において必要とされる機能を実装しています。
-
-- [Official site](https://www.zwin.dev/ja)
-- [GitHub](https://github.com/zwin-project)
-`,
-      `
-![screenshot of Zwin](/works/zwin-zen.jpg)
-
-Windowing system for XR on Linux using Wayland. By using VR HMD, you can place 2D window in the virtual space and launch 3D application.
-
-Adoped by 2022 Mitou Advanced. I implemented the feature for 2D desktop environment.
-
-- [Official site](https://www.zwin.dev)
-- [GitHub](https://github.com/zwin-project)
-`,
-    ),
-  },
   nituc_fes2023: {
     title: ja_en('宇部高専 第60回高専祭', '60th NITUC Fes'),
     category: ['Pickup', 'Website', 'Music', 'Video'],
@@ -294,15 +260,29 @@ ${soundcloud(1670022474)}
 `,
     ),
   },
-  chick_gazing_castle_town: {
-    title: () => '雛鳥が眼下に収む城下町',
+  when_days_were_still_mild: {
+    title: () => 'まだ涼しかったころ',
     category: ['Pickup', 'Music'],
     img: null,
-    tags: [{kind: 'tool', name: 'Studio One'}],
+    tags: [{kind: 'tool', name: 'Studio Pro'}],
     desc_md: soundcloud_with_ja_en(
-      2281401698,
-      'Tsukuba DTM Lab. による EP [exp.97「夏の終わり、あの道の先」](https://tsukubadtm.bandcamp.com/album/exp-97) に収録されている曲です。',
-      'The music included in EP [exp.97「夏の終わり、あの道の先」](https://tsukubadtm.bandcamp.com/album/exp-97) from Tsukuba DTM Lab.',
+      2430607056,
+      'Tsukuba DTM Lab. による EP [exp.110「natu:re」](https://tsukubadtm.bandcamp.com/album/exp-110-natu-re) に収録されている曲です。',
+      'The music included in EP [exp.110「natu:re」](https://tsukubadtm.bandcamp.com/album/exp-110-natu-re) from Tsukuba DTM Lab.',
+    ),
+  },
+  breezy_border_bridger: {
+    title: () => 'BreezyBorderBridger',
+    category: ['Pickup', 'Music', 'Video'],
+    img: '/works/BreezyBorderBridger.jpg',
+    tags: [
+      {kind: 'tool', name: 'After Effects'},
+      {kind: 'tool', name: 'Studio One'},
+    ],
+    desc_md: soundcloud_with_ja_en(
+      2236649468,
+      '動画制作に関する授業の最終課題として、楽曲および映像を制作しました。\n\nhttps://www.youtube.com/watch?v=CZk4KCCQH9I',
+      'I made this music and video for final assignment of the class related to video creation.\n\nhttps://www.youtube.com/watch?v=CZk4KCCQH9I',
     ),
   },
   september_coast: {
@@ -324,6 +304,17 @@ ${soundcloud(1670022474)}
     desc_md: () => soundcloud(1339266721),
   },
   // --- end of pickup -----------------------------------------
+  school_starts_again: {
+    title: () => 'また学校が始まる！',
+    category: ['Music'],
+    img: null,
+    tags: [{kind: 'tool', name: 'Studio Pro'}],
+    desc_md: soundcloud_with_ja_en(
+      2451452490,
+      'Tsukuba DTM Lab. による EP [exp.104「もらっておきましょう！！！！！！」](https://tsukubadtm.bandcamp.com/album/exp-104) に収録されている曲です。',
+      'The music included in EP [exp.104「もらっておきましょう！！！！！！」](https://tsukubadtm.bandcamp.com/album/exp-104) from Tsukuba DTM Lab.',
+    ),
+  },
   crystalized_cosmos: {
     title: () => 'CrystalizedCosmos',
     category: ['Music'],
@@ -332,6 +323,17 @@ ${soundcloud(1670022474)}
     desc_md: ja_en(
       '六大学合同コンピレーション [「Frontier」](https://6univ2026.propromp.workers.dev/) に収録されている曲です。',
       'The music included in the compilation album ["Frontier"](https://6univ2026.propromp.workers.dev/).',
+    ),
+  },
+  chick_gazing_castle_town: {
+    title: () => '雛鳥が眼下に収む城下町',
+    category: ['Music'],
+    img: null,
+    tags: [{kind: 'tool', name: 'Studio One'}],
+    desc_md: soundcloud_with_ja_en(
+      2281401698,
+      'Tsukuba DTM Lab. による EP [exp.97「夏の終わり、あの道の先」](https://tsukubadtm.bandcamp.com/album/exp-97) に収録されている曲です。',
+      'The music included in EP [exp.97「夏の終わり、あの道の先」](https://tsukubadtm.bandcamp.com/album/exp-97) from Tsukuba DTM Lab.',
     ),
   },
   place_to_go_back_is_always: {
@@ -369,6 +371,74 @@ ${soundcloud(1670022474)}
     img: null,
     tags: [{kind: 'tool', name: 'Studio One'}],
     desc_md: () => soundcloud(748643143),
+  },
+  yaza: {
+    title: () => 'yaza',
+    category: ['Env'],
+    img: '/works/yaza.jpg',
+    tags: [
+      {kind: 'lang', name: 'C++'},
+      {kind: 'lang', name: 'C#'},
+      {kind: 'fw/lib', name: 'Wayland'},
+      {kind: 'fw/lib', name: 'OpenGL'},
+      {kind: 'tool', name: 'Unity'},
+    ],
+    desc_md: ja_en(
+      `
+![yazaのスクリーンショット](/works/yaza.jpg)
+
+XRREAL Air 2用のwindowing systemです。termux等で起動した2D/3DアプリケーションをXREAL Air 2によって仮想空間上に表示し、自由に配置できます。
+
+高専の卒業研究として開発しました。未踏アドバンスト事業で開発したZwinのプロトコルを利用しています。
+
+コンポジタはC++およびWaylandを用いて開発しました。コンポジタはアプリケーションからテクスチャや頂点情報を受け取り、zwin-projectのライブラリであるzen-remoteを用いてディスプレイシステムへそれらを転送します。ディスプレイシステムはUnityおよびNRSDKで開発されており、C++およびOpenGLを用いて開発したプラグインをC#で読み込んでウィンドウなどの描画を行います。
+
+- [コンポジタ 'yaza' のGitHubリポジトリ](https://github.com/watasuke102/yaza)
+- [ディスプレイシステム 'zen-mirror-xreal' のGitHubリポジトリ](https://github.com/watasuke102/zen-mirror-xreal)
+`,
+      `
+A windowing system for XRREAL Air 2. It makes possible to display 2D/3D applications in the virtual space created by XREAL Air 2, and place them freely.
+
+I developed it as my graduation research at Kosen. It uses the protocol developed in Zwin, which was developed in Mitou Advanced.
+
+I developed the compositor with C++ and Wayland. The compositor receives information such as textures and vertex data from applications, and transfers them to the display system using zen-remote, a library of zwin-project. I developed the display system with Unity and NRSDK. Information such as window is drawn by a plugin, which is developed with C++ and OpenGL and is loaded by C#.
+
+- [GitHub repository of the compositor 'yaza'](https://github.com/watasuke102/yaza)
+- [GitHub repository of the display system 'zen-mirror-xreal'](https://github.com/watasuke102/zen-mirror-xreal)
+      `,
+    ),
+  },
+  zwin: {
+    title: () => 'Zwin : XR windowing system',
+    category: ['Env'],
+    img: '/works/zwin-zen.jpg',
+    tags: [
+      {kind: 'lang', name: 'C'},
+      {kind: 'fw/lib', name: 'Wayland'},
+      {kind: 'fw/lib', name: 'OpenGL'},
+    ],
+    desc_md: ja_en(
+      `
+![Zwinのスクリーンショット](/works/zwin-zen.jpg)
+
+Linux上で動作する、Waylandを用いたXR向けwindowing systemです。VR HMDを用いて、仮想空間に2Dウィンドウを配置したり、3Dアプリケーションを動かしたりすることが出来ます。
+
+2022年度の未踏アドバンスト事業に採択されました。主に2Dデスクトップ環境において必要とされる機能を実装しています。
+
+- [Official site](https://www.zwin.dev/ja)
+- [GitHub](https://github.com/zwin-project)
+`,
+      `
+![screenshot of Zwin](/works/zwin-zen.jpg)
+
+Windowing system for XR on Linux using Wayland. By using VR HMD, you can place 2D window in the virtual space and launch 3D application.
+
+Adoped by 2022 Mitou Advanced. I implemented the feature for 2D desktop environment.
+
+- [Official site](https://www.zwin.dev)
+- [GitHub](https://github.com/zwin-project)
+`,
+    ),
   },
   nituc_fes2024: {
     title: ja_en('宇部高専 第61回高専祭 Webサイト', '61st NITUC Fes Website'),
@@ -454,7 +524,7 @@ I created this to share logo proposals for the Kosen fes and to determine actual
   },
   alterlinux: {
     title: () => 'Alter Linux',
-    category: ['Music', 'Video', 'Other'],
+    category: ['Env', 'Music', 'Video'],
     img: '/works/alterlinux/i3wm.jpg',
     tags: [
       {kind: 'lang', name: 'Shell'},

@@ -29,6 +29,7 @@ interface Props {
 export function Works(props: Props) {
   const category_color: Record<WorkCategory, string> = {
     Pickup: color.p0,
+    Env: color.red,
     Website: color.blue,
     'Web App': color.cyan,
     Tool: color.purple,
