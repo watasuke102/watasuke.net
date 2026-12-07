@@ -12,6 +12,9 @@ use xxhash_rust::xxh3::xxh3_64;
 
 #[graphql_object(context = crate::Context)]
 impl Slide {
+  pub fn slug(&self) -> &str {
+    return &self.slug;
+  }
   pub fn title(&self) -> &str {
     return &self.title;
   }
@@ -39,6 +42,7 @@ pub enum SlideSource {
 }
 #[derive(Debug, Clone, serde::Deserialize)]
 struct SlideManifest {
+  slug:  String,
   title: String,
   event: Option<String>,
   date:  String,
@@ -72,6 +76,7 @@ pub fn setup_slide(contents_path: &String) -> Vec<Slide> {
 
 fn ensure_latest_slide(slide: SlideManifest, contents_path: &String) -> anyhow::Result<Slide> {
   let SlideManifest {
+    slug,
     title,
     event,
     date,
@@ -92,6 +97,7 @@ fn ensure_latest_slide(slide: SlideManifest, contents_path: &String) -> anyhow::
     }
   };
   Ok(Slide {
+    slug,
     title,
     event,
     date,

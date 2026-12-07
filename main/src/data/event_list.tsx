@@ -112,13 +112,13 @@ export function gen_event_list(lang: 'ja' | 'en'): Record<string, Event[]> {
           ? `
 ExpNoteの開発を経てFlutterを布教したくなったので、LTで雑に布教しました。
 
-- [スライド (Google Slides)](https://docs.google.com/presentation/d/1vUuO9ZfyuO-fTv9cP9IfHdoXK1sQzAmNS05QJO-iRq0/edit?usp=share_link)
+- [スライド](/slides#what-is-flutter)
 - [発表の様子 (YouTube)](https://www.youtube.com/live/LetsnbqNA-U?feature=share&t=12701)
 `
           : `
 Lightning Talk to roughly recommend Flutter.
 
-- [Slides (Google Slides)](https://docs.google.com/presentation/d/1vUuO9ZfyuO-fTv9cP9IfHdoXK1sQzAmNS05QJO-iRq0/edit?usp=share_link)
+- [Slides](/slides#what-is-flutter)
 - [Presentation Video (YouTube)](https://www.youtube.com/live/LetsnbqNA-U?feature=share&t=12701)
 `,
       },
@@ -185,7 +185,7 @@ CPU自作ゼミで、RISC-V CPUをFPGA上に実装しました。
 講義中はUARTの実装・キャラクタLCDの制御・HDMI出力を行いました。
 
 - [CPUの実装 (GitHub)](https://github.com/watasuke102/seccamp_2022_riscv_cpu)
-- [成果報告時に用いたスライド (Google Slides)](https://docs.google.com/presentation/d/1jZhWOtsE-aoRW_FdrEXbnvV6VrNH59Q2q-pH8CTHtDc/edit?usp=sharing)
+- [成果報告時に用いたスライド](/slides#seccamp22-y4-report)
 - [応募課題晒し](https://watasuke.net/blog/article/seccamp-2022-app-publish/)
 - [感想](https://watasuke.net/blog/article/the-end-of-security-camp/)
 `
@@ -194,7 +194,7 @@ Implementing RISC-V CPU on FPGA.
 I implemented UART, character LCD operation, HDMI output.
 
 - [CPU implementation (GitHub)](https://github.com/watasuke102/seccamp_2022_riscv_cpu)
-- [Slides for final result presentation (Google Slides)](https://docs.google.com/presentation/d/1jZhWOtsE-aoRW_FdrEXbnvV6VrNH59Q2q-pH8CTHtDc/edit?usp=sharing)
+- [Slides for final result presentation](/slides#seccamp22-y4-report)
 - [my application](https://watasuke.net/blog/article/seccamp-2022-app-publish/)
 - [my thoughts (blog)](https://watasuke.net/blog/article/the-end-of-security-camp/)
 `,
@@ -213,12 +213,12 @@ I implemented UART, character LCD operation, HDMI output.
 セキュリティ・キャンプ 2022のプログラムとしてLT大会が開催され、
 そこでTAGetherについて紹介しました。
 
-[スライド (Google Slides)](https://docs.google.com/presentation/d/1KDI_VyW8FBDn1HOIMIsVJAuwtDEI6TzFuUhQJHcE-8k/edit?usp=share_link)
+[スライド](/slides#sharing-self-made-services-with-friends-is-great)
 `
           : `
 Lightning Talk event is held by Security Camp 2022, and I introduced about TAGether.
 
-[Slide (Google Slides)](https://docs.google.com/presentation/d/1KDI_VyW8FBDn1HOIMIsVJAuwtDEI6TzFuUhQJHcE-8k/edit?usp=share_link)
+[Slide](/slides#sharing-self-made-services-with-friends-is-great)
 `,
       },
       {
@@ -233,7 +233,7 @@ Lightning Talk event is held by Security Camp 2022, and I introduced about TAGet
 
 Zwinは当該テーマにおいて最優秀賞を獲得しました。
 
-- [TAGetherの発表スライド (Google Slides)](https://docs.google.com/presentation/d/1wgm5F7gCZnGjSQ2yVQmgi7oVazUC1wWspEui3KikIJY/edit?usp=drive_link)
+- [TAGetherの発表スライド](/slides#geektern22-tagether)
 `
           : `
 Introduce TAGether in "Make the world more convenience" theme,
@@ -241,7 +241,7 @@ Zwin (ZIGEN at that time) in "Workelopment/Skill assist" theme.
 
 Zwin won at that theme.
 
-- [Presentation slides of TAGether (Google Slides)](https://docs.google.com/presentation/d/1wgm5F7gCZnGjSQ2yVQmgi7oVazUC1wWspEui3KikIJY/edit?usp=drive_link)
+- [Presentation slides of TAGether](/slides#geektern22-tagether)
 `,
       },
     ],
@@ -337,12 +337,12 @@ I participated as a student.
           ? `
 セキュリティ・キャンプ 2023のLT大会で、watasuke.netについて紹介しました。
 
-[スライド](https://docs.google.com/presentation/d/11Z0c9Mo95BC2r71_lEYe37K3P4eBYsQdOkmdEWlOfd0/edit?usp=sharing)
+[スライド](/slides#technologies-behind-watasuke-net)
 `
           : `
 Introduced about watasuke.net in the Lightning Talk event held by Security Camp 2023.
 
-[Slides](https://docs.google.com/presentation/d/11Z0c9Mo95BC2r71_lEYe37K3P4eBYsQdOkmdEWlOfd0/edit?usp=sharing)
+[Slides](/slides#technologies-behind-watasuke-net)
 `,
       },
       {
@@ -416,13 +416,13 @@ I participated in CAPCOM Hackathon at Osaka, and developed a game using Unity.
           ? `
 宇部高専の1年生が受講する授業「リサーチワークショップ」において、「学生向け事業のすゝめ」というタイトルで発表を行いました。セキュリティ・キャンプや未踏ジュニアなどを紹介し、応募の際に心がけると良いことを説明しました。
 
-- [発表スライド (Google Slides)](https://docs.google.com/presentation/d/1hjeEemqmPwhzLpVapBHn5QpPvll-KfhJDLonadH-CX8/edit?usp=sharing)
+- [発表スライド](/slides#introducing-programs-for-students)
 - [学生向け事業 (Cosense)](https://scrapbox.io/watasuke/%E5%AD%A6%E7%94%9F%E5%90%91%E3%81%91%E4%BA%8B%E6%A5%AD)
 `
           : `
 I talked titled "学生向け事業のすゝめ" (Invitation of students-targeted project) at class "Research Workshop", which is for 1st grade students of NITUC. I introduced projects such as Security Camp and Mitou Junior, and descibed what to keep in mind when applying for them.
           
-- [Presentation slides (Google Drive)](https://drive.google.com/drive/folders/1vTiDzJm19ykinLq1kv3aUFQSXo3Fz5iP?usp=drive_link)
+- [Presentation slides](/slides#introducing-programs-for-students)
 - [高専からの編入学について (Cosense)](https://scrapbox.io/watasuke/%E9%AB%98%E5%B0%82%E3%81%8B%E3%82%89%E3%81%AE%E7%B7%A8%E5%85%A5%E5%AD%A6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
           `,
       },
@@ -445,13 +445,17 @@ I talked titled "学生向け事業のすゝめ" (Invitation of students-targete
           ? `
 宇部高専の1～3年生に向け、進学講話を行いました。1・2年生には「進学は情報収集が9割」というタイトルで、進路全般についてのアドバイスを行いました。3年生には「受験対策まとめ」というタイトルで、受験勉強やTOEIC対策についてのアドバイスを行いました。
 
-- [発表スライド一覧 (Google Drive)](https://drive.google.com/drive/folders/1vTiDzJm19ykinLq1kv3aUFQSXo3Fz5iP?usp=drive_link)
+- [スライド「進学は情報収集が9割」（1年生用）](/slides#information-gathering-for-further-education-first-year)
+- [スライド「進学は情報収集が9割」（2年生用）](/slides#information-gathering-for-further-education-second-year)
+- [スライド「受験対策まとめ」（3年生用）](/slides#exam-preparation-summary)
 - [高専からの編入学について (Cosense)](https://scrapbox.io/watasuke/%E9%AB%98%E5%B0%82%E3%81%8B%E3%82%89%E3%81%AE%E7%B7%A8%E5%85%A5%E5%AD%A6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 `
           : `
 I talked about going to university from Kosen for 1st to 3rd grade students of NITUC. For 1st and 2nd grade students, I talked titled "進学は情報収集が9割" (90% of going to university is information gathering), giving advice about general career paths. For 3rd grade students, I talked titled "受験対策まとめ" (Summary of exam preparation), giving advice about study for the entrance exam and TOEIC preparation.
           
-- [The list of presentation slides (Google Drive)](https://drive.google.com/drive/folders/1vTiDzJm19ykinLq1kv3aUFQSXo3Fz5iP?usp=drive_link)
+- [Slides "進学は情報収集が9割" (for 1st grade)](/slides#information-gathering-for-further-education-first-year)
+- [Slides "進学は情報収集が9割" (for 2nd grade)](/slides#information-gathering-for-further-education-second-year)
+- [Slides "受験対策まとめ" (for 3rd grade)](/slides#exam-preparation-summary)
 - [高専からの編入学について (Cosense)](https://scrapbox.io/watasuke/%E9%AB%98%E5%B0%82%E3%81%8B%E3%82%89%E3%81%AE%E7%B7%A8%E5%85%A5%E5%AD%A6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
           `,
       },
@@ -567,12 +571,12 @@ I participated as a tutor of L seminar, mainly L4 "C Compiler Seminar". I suppor
           ? `
 セキュリティ・キャンプ 2025のLT大会で、プログラミング言語Idrisを紹介するLT発表を行いました。
 
-[スライド](https://docs.google.com/presentation/d/1j7JZ-Ca0xbWkfmPn7cBuTCUu_kv4pZ8MJizq6V7ts0M/edit?usp=sharing)
+[スライド](/slides#writing-correct-programs-in-idris)
 `
           : `
 I introduced about the programming language Idris in the Lightning Talk event held by Security Camp 2025.
 
-[Slides](https://docs.google.com/presentation/d/1j7JZ-Ca0xbWkfmPn7cBuTCUu_kv4pZ8MJizq6V7ts0M/edit?usp=sharing)
+[Slides](/slides#writing-correct-programs-in-idris)
 `,
       },
       {
@@ -587,12 +591,12 @@ I introduced about the programming language Idris in the Lightning Talk event he
           ? `
 ターミナル・CLI環境に関連した知見を共有するイベント 「Terminal Night #1」 にて、「作業環境の可搬性を高めるCLI」というタイトルで発表を行いました。
 
-[スライド](https://docs.google.com/presentation/d/1X27AEzed67hrQ9imimVfisMGlsdr7D_dVjRN9dzYsCw/edit?usp=sharing)
+[スライド](/slides#cli-for-portable-work-environment)
 `
           : `
 I talked about my CLI environment in the event "Terminal Night #1", which shares knowledge related to terminal and CLI environment.
 
-[Slides](https://docs.google.com/presentation/d/1X27AEzed67hrQ9imimVfisMGlsdr7D_dVjRN9dzYsCw/edit?usp=sharing)
+[Slides](/slides#cli-for-portable-work-environment)
 `,
       },
     ],
@@ -620,7 +624,7 @@ I talked about my CLI environment in the event "Terminal Night #1", which shares
 
 - [発表動画 (YouTube)](https://youtu.be/rrmmJRnIuxc?si=jj24hqZN77OQDqlx&t=938)
 - [作成したコンポジタのGitHubリポジトリ](https://github.com/watasuke102/cojt-compositor)
-- [スライド](https://docs.google.com/presentation/d/1HIclk1e5krx4W6PU3xKNloiI-ou8lpdrRN1oceZS3vs/edit?usp=sharing)
+- [スライド](/slides#cojt-linux-window-manager-with-hardware-rendering)
 `
           : `
 I took a course "Campus OJT (COJT)" at University of Tsukuba, and learned about circuit design using System Verilog for one year.
@@ -629,7 +633,7 @@ At the final presentation, I talked titled "Linux window manager with hardware r
 
 - [Presentation Video (YouTube)](https://youtu.be/rrmmJRnIuxc?si=jj24hqZN77OQDqlx&t=938)
 - [The GitHub repository of the compositor I created](https://github.com/watasuke102/cojt-compositor)
-- [Slides](https://docs.google.com/presentation/d/1HIclk1e5krx4W6PU3xKNloiI-ou8lpdrRN1oceZS3vs/edit?usp=sharing)
+- [Slides](/slides#cojt-linux-window-manager-with-hardware-rendering)
 `,
       },
       {
@@ -644,12 +648,12 @@ At the final presentation, I talked titled "Linux window manager with hardware r
           ? `
 筑波大学の情報系技術者コミュニティが開催するイベント 「UNTIL. LT #0x09」 にて、「自宅サーバーでぜんぶやる」というタイトルで発表を行いました。
 
-[スライド](https://docs.google.com/presentation/d/19nq0H1IFbT0j4EghE3joi61npFyR981LDHHosvCBsrg/edit?usp=sharing)
+[スライド](/slides#do-everything-on-home-server)
 `
           : `
 I talked what I do with my home server in the event "UNTIL. LT #0x09", held by the information technology community of University of Tsukuba.
 
-[Slides](https://docs.google.com/presentation/d/19nq0H1IFbT0j4EghE3joi61npFyR981LDHHosvCBsrg/edit?usp=sharing)
+[Slides](/slides#do-everything-on-home-server)
 `,
       },
       {
@@ -679,13 +683,13 @@ I talked what I do with my home server in the event "UNTIL. LT #0x09", held by t
           ? `
 技術系イベント「Kernel/VM探検隊＠つくば No3」にて、「FPGA でレンダリングを行うWayland コンポジタ」というタイトルで発表を行いました。
 
-- [スライド](https://github.com/watasuke102/slides/blob/main/2026-03-20_kernelvm_FPGA%E3%81%A7%E3%83%AC%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%92%E8%A1%8C%E3%81%86Wayland%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%BF/slide.pdf)
+- [スライド](/slides#wayland-compositor-rendering-with-fpga)
 - [発表の様子 (YouTube)](https://www.youtube.com/live/U6YqSfRKIRs?si=5hnqmJwmceV0qbIZ&t=620)
 `
           : `
 I talked what I do with my home server in the event "UNTIL. LT #0x09", held by the information technology community of University of Tsukuba.
 
-- [Slides](https://github.com/watasuke102/slides/blob/main/2026-03-20_kernelvm_FPGA%E3%81%A7%E3%83%AC%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0%E3%82%92%E8%A1%8C%E3%81%86Wayland%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%82%BF/slide.pdf)
+- [Slides](/slides#wayland-compositor-rendering-with-fpga)
 - [Presentation Video (YouTube)](https://www.youtube.com/live/U6YqSfRKIRs?si=5hnqmJwmceV0qbIZ&t=620)
 `,
       },
@@ -703,12 +707,12 @@ I talked what I do with my home server in the event "UNTIL. LT #0x09", held by t
           ? `
 筑波大学 情報メディア創成学類のオープンキャンパスに在校生として参加し、5分間の活動紹介および質疑応答を行いました。
 
-[スライド](https://github.com/watasuke102/slides/blob/1603977/2026-03-27_tsukubaOpenCampus2026Spring/slide.pdf)
+[スライド](/slides#itf-opencampus-activity-introduction)
 `
           : `
 I participated in the open campus of University of Tsukuba (college of Media Arts, Science and Technology) as a student, and introduced about my activities for 5 minutes and answered questions.
 
-[Slides](https://github.com/watasuke102/slides/blob/1603977/2026-03-27_tsukubaOpenCampus2026Spring/slide.pdf)
+[Slides](/slides#itf-opencampus-activity-introduction)
 `,
       },
       {
@@ -723,12 +727,12 @@ I participated in the open campus of University of Tsukuba (college of Media Art
           ? `
 筑波大学の情報系技術者コミュニティが開催するイベント 「UNTIL. LT #0x0A」 にて、「seL4 Walkthrough」というタイトルで発表を行いました。
 
-[スライド](https://github.com/watasuke102/slides/blob/3ce38dbfb2881a6567f7f77718dec9c240433493/2026-04-19_UNTIL.LT_seL4-Walkthrough/slide.pdf)
+[スライド](/slides#sel4-walkthrough)
 `
           : `
 I talked what I do with my home server in the event "UNTIL. LT #0x0A", held by the information technology community of University of Tsukuba.
 
-[Slides](https://github.com/watasuke102/slides/blob/3ce38dbfb2881a6567f7f77718dec9c240433493/2026-04-19_UNTIL.LT_seL4-Walkthrough/slide.pdf)
+[Slides](/slides#sel4-walkthrough)
 `,
       },
       {
@@ -760,12 +764,12 @@ I talked what I do with my home server in the event "UNTIL. LT #0x0A", held by t
           ? `
 宇部高専の1年生が受講する授業「リサーチワークショップ」において、「1年生から始める！進路探索と課外活動のすすめ」というタイトルで発表を行いました。進路の考え方、セキュリティ・キャンプおよび未踏ジュニア等の学生向け事業の布教、1年生のうちから意識しておくと良いことを説明しました。
 
-[スライド](https://github.com/watasuke102/slides/blob/962dd55b4c07cafb26210d9a4f1ce207653c9446/2026-07-13_NITUC-researchWorkShop_1%E5%B9%B4%E7%94%9F%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%EF%BC%81%E9%80%B2%E8%B7%AF%E6%8E%A2%E7%B4%A2%E3%81%A8%E8%AA%B2%E5%A4%96%E6%B4%BB%E5%8B%95%E3%81%AE%E3%81%99%E3%81%99%E3%82%81/slide.pdf)
+[スライド](/slides#career-exploration-and-extracurricular-activities-from-first-year)
 `
           : `
 I talked titled "1年生から始める！進路探索と課外活動のすすめ" (Start from 1st grade: invitation of career exploration and students-targeted projects) at class "Research Workshop", which is for 1st grade students of NITUC. I introduced how to seek future careear, projects such as Security Camp and Mitou Junior, and things that are better to keep in mind at 1st grade.
           
-[Slides](https://github.com/watasuke102/slides/blob/962dd55b4c07cafb26210d9a4f1ce207653c9446/2026-07-13_NITUC-researchWorkShop_1%E5%B9%B4%E7%94%9F%E3%81%8B%E3%82%89%E5%A7%8B%E3%82%81%E3%82%8B%EF%BC%81%E9%80%B2%E8%B7%AF%E6%8E%A2%E7%B4%A2%E3%81%A8%E8%AA%B2%E5%A4%96%E6%B4%BB%E5%8B%95%E3%81%AE%E3%81%99%E3%81%99%E3%82%81/slide.pdf)
+[Slides](/slides#career-exploration-and-extracurricular-activities-from-first-year)
           `,
       },
       {
@@ -780,12 +784,12 @@ I talked titled "1年生から始める！進路探索と課外活動のすす�
           ? `
 筑波大学の学生によるLTイベント「re:master-LT #1」にて、「情報デザインⅡの話2」というタイトルで発表を行いました。
 
-[スライド](https://github.com/watasuke102/slides/blob/6703083084f6ba56a44f6d3c0b7094c6678e3b93/2026-07-25_remaster-lt-1_%E6%83%85%E5%A0%B1%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E2%85%A1%E3%81%AE%E8%A9%B12/slide.pdf)
+[スライド](/slides#about-information-design-two-part-two)
 `
           : `
 I talked titled "情報デザインⅡの話2" (Talk about Information Design II 2) at the LT event "re:master-LT #1" by students in University of Tsukuba.
           
-[Slides](https://github.com/watasuke102/slides/blob/6703083084f6ba56a44f6d3c0b7094c6678e3b93/2026-07-25_remaster-lt-1_%E6%83%85%E5%A0%B1%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3%E2%85%A1%E3%81%AE%E8%A9%B12/slide.pdf)
+[Slides](/slides#about-information-design-two-part-two)
           `,
       },
     ],

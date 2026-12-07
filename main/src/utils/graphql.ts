@@ -218,6 +218,7 @@ export type Slide = {
   content: SlideContent;
   date: Scalars['String']['output'];
   event?: Maybe<Scalars['String']['output']>;
+  slug: Scalars['String']['output'];
   title: Scalars['String']['output'];
 };
 
@@ -318,7 +319,7 @@ export type MonthlyPageQuery = { __typename?: 'Query', monthly?: { __typename?: 
 export type AllSlidesQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type AllSlidesQuery = { __typename?: 'Query', allSlides: Array<{ __typename?: 'Slide', title: string, event?: string | null, date: string, content:
+export type AllSlidesQuery = { __typename?: 'Query', allSlides: Array<{ __typename?: 'Slide', slug: string, title: string, event?: string | null, date: string, content:
       | { __typename?: 'GoogleSlide', embedId: string }
       | { __typename?: 'TypstSlide', pages: Array<string> }
      }> };
@@ -514,6 +515,7 @@ export const MonthlyPageDocument = gql`
 export const AllSlidesDocument = gql`
     query allSlides {
   allSlides {
+    slug
     title
     event
     date

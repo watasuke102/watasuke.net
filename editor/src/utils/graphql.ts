@@ -218,6 +218,7 @@ export type Slide = {
   content: SlideContent;
   date: Scalars['String']['output'];
   event?: Maybe<Scalars['String']['output']>;
+  slug: Scalars['String']['output'];
   title: Scalars['String']['output'];
 };
 

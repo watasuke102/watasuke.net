@@ -60,6 +60,7 @@ pub(crate) type MonthlyMap = HashMap<MonthlyKey, Monthly>;
 
 #[derive(Clone, Debug)]
 pub struct Slide {
+  pub(crate) slug:    String,
   pub(crate) title:   String,
   pub(crate) event:   Option<String>,
   pub(crate) date:    String,

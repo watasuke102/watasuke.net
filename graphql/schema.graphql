@@ -75,6 +75,7 @@ type Sitedata {
 }
 
 type Slide {
+  slug: String!
   title: String!
   event: String
   date: String!

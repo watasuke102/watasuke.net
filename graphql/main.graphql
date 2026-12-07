@@ -151,6 +151,7 @@ query monthlyPage($year: Int!, $month: Int!) {
 
 query allSlides {
   allSlides {
+    slug
     title
     event
     date

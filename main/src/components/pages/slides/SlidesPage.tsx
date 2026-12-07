@@ -22,8 +22,7 @@ interface Props {
 }
 export function SlidesPage({slides}: Props) {
   const [selected, set_selected_raw] = React.useState(-1);
-  const set_selected = (i: number) => {
-    set_selected_raw(i);
+  const scroll_to_viewer = () => {
     const element = document.getElementById(viewer_id);
     if (element) {
       window.scroll({
@@ -32,6 +31,25 @@ export function SlidesPage({slides}: Props) {
       });
     }
   };
+  const set_selected = (i: number) => {
+    set_selected_raw(i);
+    window.history.replaceState(null, '', `#${slides[i].slug}`);
+    scroll_to_viewer();
+  };
+
+  React.useEffect(() => {
+    const select_from_hash = () => {
+      const slug = decodeURIComponent(window.location.hash.slice(1));
+      const i = slides.findIndex(e => e.slug === slug);
+      if (i !== -1) {
+        set_selected_raw(i);
+        scroll_to_viewer();
+      }
+    };
+    select_from_hash();
+    window.addEventListener('hashchange', select_from_hash);
+    return () => window.removeEventListener('hashchange', select_from_hash);
+  }, [slides]);
 
   return (
     <div className={css.container}>
