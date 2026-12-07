@@ -19,6 +19,23 @@ interface Props {
 
 export function Menu(props: Props) {
   const [is_open, set_is_open] = React.useState(false);
+  const container_ref = React.useRef<HTMLDivElement>(null);
+
+  React.useEffect(() => {
+    if (!is_open) {
+      return;
+    }
+    const on_click = (e: MouseEvent) => {
+      if (
+        e.target instanceof Node &&
+        !container_ref.current?.contains(e.target)
+      ) {
+        set_is_open(false);
+      }
+    };
+    document.addEventListener('click', on_click);
+    return () => document.removeEventListener('click', on_click);
+  }, [is_open]);
   const should_reduce_motion = useReducedMotion();
   const duration = (() => {
     if (should_reduce_motion) {
@@ -31,7 +48,7 @@ export function Menu(props: Props) {
   })();
 
   return (
-    <div className={css.container}>
+    <div className={css.container} ref={container_ref}>
       <AnimatePresence>
         {is_open && (
           <motion.nav
