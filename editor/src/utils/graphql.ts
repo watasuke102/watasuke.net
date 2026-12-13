@@ -2,11 +2,6 @@ import { GraphQLClient, type RequestOptions } from 'graphql-request';
 import gql from 'graphql-tag';
 export type Maybe<T> = T | null;
 export type InputMaybe<T> = Maybe<T>;
-export type Exact<T extends { [key: string]: unknown }> = { [K in keyof T]: T[K] };
-export type MakeOptional<T, K extends keyof T> = Omit<T, K> & { [SubKey in K]?: Maybe<T[SubKey]> };
-export type MakeMaybe<T, K extends keyof T> = Omit<T, K> & { [SubKey in K]: Maybe<T[SubKey]> };
-export type MakeEmpty<T extends { [key: string]: unknown }, K extends keyof T> = { [_ in K]?: never };
-export type Incremental<T> = T | { [P in keyof T]?: P extends ' $fragmentName' | '__typename' ? T[P] : never };
 type GraphQLClientRequestHeaders = RequestOptions['requestHeaders'];
 /** All built-in and custom scalars, mapped to their actual values */
 export type Scalars = {
@@ -236,140 +231,144 @@ export type TypstSlide = {
   pages: Array<Scalars['String']['output']>;
 };
 
+/** Internal type. DO NOT USE DIRECTLY. */
+type Exact<T extends { [key: string]: unknown }> = { [K in keyof T]: T[K] };
+/** Internal type. DO NOT USE DIRECTLY. */
+export type Incremental<T> = T | { [P in keyof T]?: P extends ' $fragmentName' | '__typename' ? T[P] : never };
 export type IndexPageQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type IndexPageQuery = { __typename?: 'Query', allArticles: Array<{ __typename?: 'Article', slug: string, title: string, isFavorite: boolean, publishedAt: string, updatedAt: string, isPublished: boolean }>, allMonthlies: Array<{ __typename?: 'Monthly', year: number, month: number, updatedAt: string, publishedAt: string }> };
+export type IndexPageQuery = { allArticles: Array<{ slug: string, title: string, isFavorite: boolean, publishedAt: string, updatedAt: string, isPublished: boolean }>, allMonthlies: Array<{ year: number, month: number, updatedAt: string, publishedAt: string }> };
 
 export type ArticleEditPageQueryVariables = Exact<{
-  slug: Scalars['String']['input'];
+  slug: string;
 }>;
 
 
-export type ArticleEditPageQuery = { __typename?: 'Query', article?: { __typename?: 'Article', slug: string, title: string, tldr: string, tldrReal?: string | null, publishedAt: string, updatedAt: string, isFavorite: boolean, isPublished: boolean, body: string, tags: Array<{ __typename?: 'Tag', slug: string, name: string }> } | null, allTags: Array<{ __typename?: 'Tag', slug: string, name: string }> };
+export type ArticleEditPageQuery = { article: { slug: string, title: string, tldr: string, tldrReal: string | null, publishedAt: string, updatedAt: string, isFavorite: boolean, isPublished: boolean, body: string, tags: Array<{ slug: string, name: string }> } | null, allTags: Array<{ slug: string, name: string }> };
 
 export type ArticlePreviewPageQueryVariables = Exact<{
-  slug: Scalars['String']['input'];
+  slug: string;
 }>;
 
 
-export type ArticlePreviewPageQuery = { __typename?: 'Query', article?: { __typename?: 'Article', slug: string, title: string, body: string } | null };
+export type ArticlePreviewPageQuery = { article: { slug: string, title: string, body: string } | null };
 
 export type AllTagsQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type AllTagsQuery = { __typename?: 'Query', allTags: Array<{ __typename?: 'Tag', slug: string, name: string }> };
+export type AllTagsQuery = { allTags: Array<{ slug: string, name: string }> };
 
 export type MonthlyEditPageQueryVariables = Exact<{
-  year: Scalars['Int']['input'];
-  month: Scalars['Int']['input'];
+  year: number;
+  month: number;
 }>;
 
 
-export type MonthlyEditPageQuery = { __typename?: 'Query', monthly?: { __typename?: 'Monthly', year: number, month: number, tldr: string, body: string, updatedAt: string, publishedAt: string } | null };
+export type MonthlyEditPageQuery = { monthly: { year: number, month: number, tldr: string, body: string, updatedAt: string, publishedAt: string } | null };
 
 export type ProfileQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type ProfileQuery = { __typename?: 'Query', sitedata: { __typename?: 'Sitedata', profile: string } };
+export type ProfileQuery = { sitedata: { profile: string } };
 
 export type NewTagMutationVariables = Exact<{
-  slug: Scalars['String']['input'];
-  title: Scalars['String']['input'];
+  slug: string;
+  title: string;
 }>;
 
 
-export type NewTagMutation = { __typename?: 'Mutation', newTag: string };
+export type NewTagMutation = { newTag: string };
 
 export type NewArticleMutationVariables = Exact<{
-  slug: Scalars['String']['input'];
-  title: Scalars['String']['input'];
+  slug: string;
+  title: string;
 }>;
 
 
-export type NewArticleMutation = { __typename?: 'Mutation', newArticle: string };
+export type NewArticleMutation = { newArticle: string };
 
 export type UpdateArticleMutationVariables = Exact<{
-  slug: Scalars['String']['input'];
-  title: Scalars['String']['input'];
-  tldr: Scalars['String']['input'];
-  tags: Array<Scalars['String']['input']> | Scalars['String']['input'];
-  isFavorite: Scalars['Boolean']['input'];
-  body: Scalars['String']['input'];
+  slug: string;
+  title: string;
+  tldr: string;
+  tags: Array<string> | string;
+  isFavorite: boolean;
+  body: string;
 }>;
 
 
-export type UpdateArticleMutation = { __typename?: 'Mutation', updateArticle: string };
+export type UpdateArticleMutation = { updateArticle: string };
 
 export type PublishArticleMutationVariables = Exact<{
-  slug: Scalars['String']['input'];
-  should_commit: Scalars['Boolean']['input'];
-  should_push: Scalars['Boolean']['input'];
+  slug: string;
+  should_commit: boolean;
+  should_push: boolean;
 }>;
 
 
-export type PublishArticleMutation = { __typename?: 'Mutation', publishArticle: string };
+export type PublishArticleMutation = { publishArticle: string };
 
 export type RenewArticleMutationVariables = Exact<{
-  slug: Scalars['String']['input'];
-  commit_message: Scalars['String']['input'];
-  should_push: Scalars['Boolean']['input'];
+  slug: string;
+  commit_message: string;
+  should_push: boolean;
 }>;
 
 
-export type RenewArticleMutation = { __typename?: 'Mutation', renewArticle: string };
+export type RenewArticleMutation = { renewArticle: string };
 
 export type NewMonthlyMutationVariables = Exact<{
-  year: Scalars['Int']['input'];
-  month: Scalars['Int']['input'];
+  year: number;
+  month: number;
 }>;
 
 
-export type NewMonthlyMutation = { __typename?: 'Mutation', newMonthly: string };
+export type NewMonthlyMutation = { newMonthly: string };
 
 export type UpdateMonthlyMutationVariables = Exact<{
-  year: Scalars['Int']['input'];
-  month: Scalars['Int']['input'];
-  tldr: Scalars['String']['input'];
-  body: Scalars['String']['input'];
+  year: number;
+  month: number;
+  tldr: string;
+  body: string;
 }>;
 
 
-export type UpdateMonthlyMutation = { __typename?: 'Mutation', updateMonthly: string };
+export type UpdateMonthlyMutation = { updateMonthly: string };
 
 export type PublishMonthlyMutationVariables = Exact<{
-  year: Scalars['Int']['input'];
-  month: Scalars['Int']['input'];
-  should_commit: Scalars['Boolean']['input'];
-  should_push: Scalars['Boolean']['input'];
+  year: number;
+  month: number;
+  should_commit: boolean;
+  should_push: boolean;
 }>;
 
 
-export type PublishMonthlyMutation = { __typename?: 'Mutation', publishMonthly: string };
+export type PublishMonthlyMutation = { publishMonthly: string };
 
 export type RenewMonthlyMutationVariables = Exact<{
-  year: Scalars['Int']['input'];
-  month: Scalars['Int']['input'];
-  commit_message: Scalars['String']['input'];
-  should_push: Scalars['Boolean']['input'];
+  year: number;
+  month: number;
+  commit_message: string;
+  should_push: boolean;
 }>;
 
 
-export type RenewMonthlyMutation = { __typename?: 'Mutation', renewMonthly: string };
+export type RenewMonthlyMutation = { renewMonthly: string };
 
 export type UpdateProfileMutationVariables = Exact<{
-  profile: Scalars['String']['input'];
+  profile: string;
 }>;
 
 
-export type UpdateProfileMutation = { __typename?: 'Mutation', updateProfile: string };
+export type UpdateProfileMutation = { updateProfile: string };
 
 export type RenewProfileMutationVariables = Exact<{
-  commit_message: Scalars['String']['input'];
+  commit_message: string;
 }>;
 
 
-export type RenewProfileMutation = { __typename?: 'Mutation', renewProfile: string };
+export type RenewProfileMutation = { renewProfile: string };
 
 
 export const IndexPageDocument = gql`

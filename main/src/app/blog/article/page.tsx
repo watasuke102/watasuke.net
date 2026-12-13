@@ -7,9 +7,9 @@
 import * as css from '@pages/blog.css';
 import Link from 'next/link';
 import '@watasuke.net/common/style/base.css';
-import {Breadcrumb} from '@common/Breadcrumb/Breadcrumb';
 import React from 'react';
 import {AdsInArticle} from '@watasuke.net/common/Ads/AdsInArticle';
+import {Breadcrumb} from '@common/Breadcrumb/Breadcrumb';
 import {ArticleList} from '@feature/ArticleList/ArticleList';
 import {Menu} from '@feature/Layout/Menu/Menu/Menu';
 import {GenBreadcrumb} from '@utils/Breadcrumb';

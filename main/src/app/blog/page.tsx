@@ -9,6 +9,7 @@ import '@watasuke.net/common/style/base.css';
 import React from 'react';
 import Link from 'next/link';
 import {AdsInArticle} from '@watasuke.net/common/Ads/AdsInArticle';
+import {Breadcrumb} from '@common/Breadcrumb/Breadcrumb';
 import {ArticleList} from '@feature/ArticleList/ArticleList';
 import {AllTagList} from '@feature/Tag/AllTagList';
 import {Menu} from '@feature/Layout/Menu/Menu/Menu';
@@ -16,7 +17,6 @@ import {MonthlyTable} from '@feature/Monthly/MonthlyTable/MonthlyTable';
 import {GenBreadcrumb} from '@utils/Breadcrumb';
 import {gen_template, JsonLd} from '@utils/Metadata';
 import {ql} from '@utils/QL';
-import {Breadcrumb} from '@common/Breadcrumb/Breadcrumb';
 import FeedIcon from '@assets/icons/general/feed.svg';
 
 const breadcrumb_list = GenBreadcrumb([{name: 'Blog'}]);

@@ -2,11 +2,6 @@ import { GraphQLClient, type RequestOptions } from 'graphql-request';
 import gql from 'graphql-tag';
 export type Maybe<T> = T | null;
 export type InputMaybe<T> = Maybe<T>;
-export type Exact<T extends { [key: string]: unknown }> = { [K in keyof T]: T[K] };
-export type MakeOptional<T, K extends keyof T> = Omit<T, K> & { [SubKey in K]?: Maybe<T[SubKey]> };
-export type MakeMaybe<T, K extends keyof T> = Omit<T, K> & { [SubKey in K]: Maybe<T[SubKey]> };
-export type MakeEmpty<T extends { [key: string]: unknown }, K extends keyof T> = { [_ in K]?: never };
-export type Incremental<T> = T | { [P in keyof T]?: P extends ' $fragmentName' | '__typename' ? T[P] : never };
 type GraphQLClientRequestHeaders = RequestOptions['requestHeaders'];
 /** All built-in and custom scalars, mapped to their actual values */
 export type Scalars = {
@@ -236,113 +231,117 @@ export type TypstSlide = {
   pages: Array<Scalars['String']['output']>;
 };
 
+/** Internal type. DO NOT USE DIRECTLY. */
+type Exact<T extends { [key: string]: unknown }> = { [K in keyof T]: T[K] };
+/** Internal type. DO NOT USE DIRECTLY. */
+export type Incremental<T> = T | { [P in keyof T]?: P extends ' $fragmentName' | '__typename' ? T[P] : never };
 export type BlogPageQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type BlogPageQuery = { __typename?: 'Query', allPublicArticles: Array<{ __typename?: 'Article', slug: string, title: string, tldr: string, isFavorite: boolean, publishedAt: string, updatedAt: string, tags: Array<{ __typename?: 'Tag', slug: string, name: string }> }>, allPublicMonthlies: Array<{ __typename?: 'Monthly', year: number, month: number, tldr: string }> };
+export type BlogPageQuery = { allPublicArticles: Array<{ slug: string, title: string, tldr: string, isFavorite: boolean, publishedAt: string, updatedAt: string, tags: Array<{ slug: string, name: string }> }>, allPublicMonthlies: Array<{ year: number, month: number, tldr: string }> };
 
 export type AllArticlesQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type AllArticlesQuery = { __typename?: 'Query', allPublicArticles: Array<{ __typename?: 'Article', slug: string, title: string, tldr: string, isFavorite: boolean, publishedAt: string, updatedAt: string, tags: Array<{ __typename?: 'Tag', slug: string, name: string }> }> };
+export type AllArticlesQuery = { allPublicArticles: Array<{ slug: string, title: string, tldr: string, isFavorite: boolean, publishedAt: string, updatedAt: string, tags: Array<{ slug: string, name: string }> }> };
 
 export type AllFavoriteArticlesQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type AllFavoriteArticlesQuery = { __typename?: 'Query', allPublicArticles: Array<{ __typename?: 'Article', slug: string, title: string, tldr: string, isFavorite: boolean, publishedAt: string, updatedAt: string, tags: Array<{ __typename?: 'Tag', slug: string, name: string }> }> };
+export type AllFavoriteArticlesQuery = { allPublicArticles: Array<{ slug: string, title: string, tldr: string, isFavorite: boolean, publishedAt: string, updatedAt: string, tags: Array<{ slug: string, name: string }> }> };
 
 export type AllArticleSlugsQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type AllArticleSlugsQuery = { __typename?: 'Query', allPublicArticles: Array<{ __typename?: 'Article', slug: string }> };
+export type AllArticleSlugsQuery = { allPublicArticles: Array<{ slug: string }> };
 
 export type ArticleForArticlePageQueryVariables = Exact<{
-  slug: Scalars['String']['input'];
+  slug: string;
 }>;
 
 
-export type ArticleForArticlePageQuery = { __typename?: 'Query', article?: { __typename?: 'Article', slug: string, title: string, publishedAt: string, updatedAt: string, body: string, tags: Array<{ __typename?: 'Tag', slug: string, name: string }> } | null, neighbors: { __typename?: 'Neighbor', older?: { __typename?: 'Article', slug: string, title: string } | null, newer?: { __typename?: 'Article', slug: string, title: string } | null } };
+export type ArticleForArticlePageQuery = { article: { slug: string, title: string, publishedAt: string, updatedAt: string, body: string, tags: Array<{ slug: string, name: string }> } | null, neighbors: { older: { slug: string, title: string } | null, newer: { slug: string, title: string } | null } };
 
 export type ArticleForInnerEmbedQueryVariables = Exact<{
-  slug: Scalars['String']['input'];
+  slug: string;
 }>;
 
 
-export type ArticleForInnerEmbedQuery = { __typename?: 'Query', article?: { __typename?: 'Article', title: string, tldr: string } | null };
+export type ArticleForInnerEmbedQuery = { article: { title: string, tldr: string } | null };
 
 export type ArticlesWithTagQueryVariables = Exact<{
-  tagSlug: Scalars['String']['input'];
+  tagSlug: string;
 }>;
 
 
-export type ArticlesWithTagQuery = { __typename?: 'Query', allPublicArticles: Array<{ __typename?: 'Article', slug: string, title: string, tldr: string, isFavorite: boolean, publishedAt: string, updatedAt: string, tags: Array<{ __typename?: 'Tag', slug: string, name: string }> }>, tag?: { __typename?: 'Tag', slug: string, name: string } | null };
+export type ArticlesWithTagQuery = { allPublicArticles: Array<{ slug: string, title: string, tldr: string, isFavorite: boolean, publishedAt: string, updatedAt: string, tags: Array<{ slug: string, name: string }> }>, tag: { slug: string, name: string } | null };
 
 export type ArticleMeadataQueryVariables = Exact<{
-  slug: Scalars['String']['input'];
+  slug: string;
 }>;
 
 
-export type ArticleMeadataQuery = { __typename?: 'Query', article?: { __typename?: 'Article', title: string, tldr: string } | null };
+export type ArticleMeadataQuery = { article: { title: string, tldr: string } | null };
 
 export type AllTagsQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type AllTagsQuery = { __typename?: 'Query', allTags: Array<{ __typename?: 'Tag', slug: string, name: string }> };
+export type AllTagsQuery = { allTags: Array<{ slug: string, name: string }> };
 
 export type AllTagSlugsQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type AllTagSlugsQuery = { __typename?: 'Query', allTags: Array<{ __typename?: 'Tag', slug: string }> };
+export type AllTagSlugsQuery = { allTags: Array<{ slug: string }> };
 
 export type TagQueryVariables = Exact<{
-  slug: Scalars['String']['input'];
+  slug: string;
 }>;
 
 
-export type TagQuery = { __typename?: 'Query', tag?: { __typename?: 'Tag', slug: string, name: string } | null };
+export type TagQuery = { tag: { slug: string, name: string } | null };
 
 export type AllMonthliesQueryVariables = Exact<{
-  year?: InputMaybe<Scalars['Int']['input']>;
+  year?: number | null | undefined;
 }>;
 
 
-export type AllMonthliesQuery = { __typename?: 'Query', allPublicMonthlies: Array<{ __typename?: 'Monthly', year: number, month: number, tldr: string, publishedAt: string }> };
+export type AllMonthliesQuery = { allPublicMonthlies: Array<{ year: number, month: number, tldr: string, publishedAt: string }> };
 
 export type MonthlyPageQueryVariables = Exact<{
-  year: Scalars['Int']['input'];
-  month: Scalars['Int']['input'];
+  year: number;
+  month: number;
 }>;
 
 
-export type MonthlyPageQuery = { __typename?: 'Query', monthly?: { __typename?: 'Monthly', year: number, month: number, tldr: string, body: string } | null, allPublicMonthlies: Array<{ __typename?: 'Monthly', month: number }> };
+export type MonthlyPageQuery = { monthly: { year: number, month: number, tldr: string, body: string } | null, allPublicMonthlies: Array<{ month: number }> };
 
 export type AllSlidesQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type AllSlidesQuery = { __typename?: 'Query', allSlides: Array<{ __typename?: 'Slide', slug: string, title: string, event?: string | null, date: string, content:
-      | { __typename?: 'GoogleSlide', embedId: string }
-      | { __typename?: 'TypstSlide', pages: Array<string> }
+export type AllSlidesQuery = { allSlides: Array<{ slug: string, title: string, event: string | null, date: string, content:
+      | { embedId: string }
+      | { pages: Array<string> }
      }> };
 
 export type SitemapInfoQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type SitemapInfoQuery = { __typename?: 'Query', allPublicArticles: Array<{ __typename?: 'Article', slug: string, updatedAt: string }>, allTags: Array<{ __typename?: 'Tag', slug: string }> };
+export type SitemapInfoQuery = { allPublicArticles: Array<{ slug: string, updatedAt: string }>, allTags: Array<{ slug: string }> };
 
 export type ContentsGitHashQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type ContentsGitHashQuery = { __typename?: 'Query', contentsGitHeadHash: string };
+export type ContentsGitHashQuery = { contentsGitHeadHash: string };
 
 export type ShortProfileQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type ShortProfileQuery = { __typename?: 'Query', sitedata: { __typename?: 'Sitedata', shortProfile: string } };
+export type ShortProfileQuery = { sitedata: { shortProfile: string } };
 
 export type ProfileQueryVariables = Exact<{ [key: string]: never; }>;
 
 
-export type ProfileQuery = { __typename?: 'Query', sitedata: { __typename?: 'Sitedata', profile: string } };
+export type ProfileQuery = { sitedata: { profile: string } };
 
 
 export const BlogPageDocument = gql`

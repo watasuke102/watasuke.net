@@ -18,25 +18,27 @@
   },
   "homepage": "https://github.com/watasuke102/watasuke.net#readme",
   "devDependencies": {
-    "@eslint/compat": "^1.4.0",
-    "@eslint/eslintrc": "^3.3.5",
-    "@eslint/js": "^9.37.0",
-    "@graphql-codegen/cli": "^6.2.1",
-    "@graphql-codegen/client-preset": "^5.2.4",
-    "@graphql-codegen/typescript": "^5.0.9",
-    "@graphql-codegen/typescript-graphql-request": "^7.0.0",
-    "@graphql-codegen/typescript-operations": "^5.0.9",
-    "@tony.ganchev/eslint-plugin-header": "^3.3.1",
+    "@eslint/compat": "^2.1.1",
+    "@eslint/eslintrc": "^3.3.7",
+    "@eslint/js": "^10.0.1",
+    "@graphql-codegen/cli": "^8.0.0",
+    "@graphql-codegen/client-preset": "^7.0.1",
+    "@graphql-codegen/typescript": "^7.0.1",
+    "@graphql-codegen/typescript-graphql-request": "^8.0.2",
+    "@graphql-codegen/typescript-operations": "^7.0.4",
+    "@tony.ganchev/eslint-plugin-header": "^3.4.4",
     "@types/eslint": "^9.6.1",
-    "@typescript-eslint/eslint-plugin": "^8.48.1",
-    "@typescript-eslint/parser": "^8.57.0",
-    "eslint-config-next": "^16.1.6",
-    "eslint-config-prettier": "^10.1.8",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.1",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-unused-imports": "^4.4.1",
-    "prettier": "^3.8.1",
-    "typescript-eslint": "^8.57.0"
+    "graphql": "^16.15.0",
+    "prettier": "^3.10.2",
+    "typescript-eslint": "^8.75.0"
   },
   "workspaces": [
     "main",
@@ -44,5 +46,8 @@
     "config",
     "common"
   ],
-  "packageManager": "yarn@1.22.22+sha1.ac34549e6aa8e7ead463a7407e1c7390f61a6610"
+  "packageManager": "yarn@1.22.22+sha1.ac34549e6aa8e7ead463a7407e1c7390f61a6610",
+  "overrides": {
+    "eslint": "$eslint"
+  }
 }

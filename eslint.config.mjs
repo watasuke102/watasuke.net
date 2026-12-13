@@ -5,6 +5,7 @@
 // Twitter: @watasuke1024
 // This software is released under the MIT or MIT SUSHI-WARE License.
 // @ts-check
+import {fixupConfigRules, fixupPluginRules} from '@eslint/compat';
 import headerPlugin from '@tony.ganchev/eslint-plugin-header';
 import importPlugin from 'eslint-plugin-import';
 import jsxA11y from 'eslint-plugin-jsx-a11y';
@@ -14,9 +15,11 @@ import prettier from 'eslint-config-prettier/flat';
 import unusedImportsPlugin from 'eslint-plugin-unused-imports';
 import {defineConfig, globalIgnores} from 'eslint/config';
 
+// eslint-config-next bundles plugins (e.g. eslint-plugin-import, eslint-plugin-react)
+// that still use APIs removed in ESLint v10, so wrap them with @eslint/compat
 export default defineConfig(
-  ...nextVitals,
-  ...nextTs,
+  ...fixupConfigRules(nextVitals),
+  ...fixupConfigRules(nextTs),
   prettier,
   globalIgnores([
     '**/.next/**',
@@ -27,10 +30,10 @@ export default defineConfig(
   {
     files: ['**/*.{j,t}s', '**/*.{j,t}sx'],
     plugins: {
-      a11y: jsxA11y,
+      a11y: fixupPluginRules(jsxA11y),
       'unused-imports': unusedImportsPlugin,
       header: headerPlugin,
-      import: importPlugin,
+      import: fixupPluginRules(importPlugin),
     },
     rules: {
       ...jsxA11y.flatConfigs.strict.rules,

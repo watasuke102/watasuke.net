@@ -5,9 +5,9 @@
 // Twitter: @watasuke1024
 // This software is released under the MIT or MIT SUSHI-WARE License.
 import '@watasuke.net/common/style/base.css';
-import {Breadcrumb} from '@common/Breadcrumb/Breadcrumb';
 import React from 'react';
 import {AdsInArticle} from '@watasuke.net/common/Ads/AdsInArticle';
+import {Breadcrumb} from '@common/Breadcrumb/Breadcrumb';
 import {AllTagList} from '@feature/Tag/AllTagList';
 import {Menu} from '@feature/Layout/Menu/Menu/Menu';
 import {GenBreadcrumb} from '@utils/Breadcrumb';

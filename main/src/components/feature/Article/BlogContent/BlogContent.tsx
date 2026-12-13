@@ -7,12 +7,12 @@
 import {apiUrl} from '@watasuke.net/config/config';
 import * as css from './BlogContent.css';
 import React from 'react';
-import {ShareList} from '@common/ShareList/ShareList';
 import Link from 'next/link';
 import {AdsInArticle} from '@watasuke.net/common/Ads/AdsInArticle';
 import {classnames as cs} from '@watasuke.net/common/style/classnames';
 import Heading from '@watasuke.net/common/Heading/Heading';
 import {Markdown} from '@watasuke.net/common/Markdown/Body/Body';
+import {ShareList} from '@common/ShareList/ShareList';
 import {EmbedCard} from '@feature/Article/EmbedCard/EmbedCard';
 import {InnerEmbedCard} from '@feature/Article/InnerEmbedCard/InnerEmbedCard';
 import {TocInArticle} from '@feature/TableOfContents/TocInArticle/TocInArticle';

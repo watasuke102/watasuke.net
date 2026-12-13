@@ -6,9 +6,9 @@
 // This software is released under the MIT or MIT SUSHI-WARE License.
 import * as css from '@feature/Article/Article.css';
 import Link from 'next/link';
-import {Breadcrumb} from '@common/Breadcrumb/Breadcrumb';
 import {ExtractHeading} from '@watasuke.net/common/Heading/ExtractHeading';
 import {TocMapper} from '@watasuke.net/common/TocMapper/TocMapper';
+import {Breadcrumb} from '@common/Breadcrumb/Breadcrumb';
 import {AllTagList} from '@feature/Tag/AllTagList';
 import {BlogContent} from '@feature/Article/BlogContent/BlogContent';
 import {ProfileCard} from '@feature/Article/ProfileCard/ProfileCard';

@@ -6,12 +6,12 @@
 // This software is released under the MIT or MIT SUSHI-WARE License.
 import * as css from './Welcome.css';
 import {motion} from 'framer-motion';
-import {Avatar} from '@common/Avatar/Avatar';
 import {color} from '@watasuke.net/common/style/color';
 import {easing} from '@watasuke.net/common/style/easing';
 import {HorizontalEmerge} from '@pages/portfolio/components/HorizontalEmerge/HorizontalEmerge';
 import {FadeFloatIn} from '@pages/portfolio/components/FadeFloatIn/FadeFloatIn';
 import * as constant from '@pages/portfolio/constant';
+import {Avatar} from '@common/Avatar/Avatar';
 import IconDoubleDown from '@assets/icons/general/double-down.svg';
 import IconGitHub from '@assets/icons/Links/github.svg';
 import IconTwitter from '@assets/icons/Links/twitter.svg';

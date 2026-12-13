@@ -12,6 +12,7 @@ import {AdsInArticle} from '@watasuke.net/common/Ads/AdsInArticle';
 import {ExtractHeading} from '@watasuke.net/common/Heading/ExtractHeading';
 import {Markdown} from '@watasuke.net/common/Markdown/Body/Body';
 import {TocMapper} from '@watasuke.net/common/TocMapper/TocMapper';
+import {Breadcrumb} from '@common/Breadcrumb/Breadcrumb';
 import {EmbedCard} from '@feature/Article/EmbedCard/EmbedCard';
 import {InnerEmbedCard} from '@feature/Article/InnerEmbedCard/InnerEmbedCard';
 import {ProfileCard} from '@feature/Article/ProfileCard/ProfileCard';
@@ -21,7 +22,6 @@ import {TocInArticle} from '@feature/TableOfContents/TocInArticle/TocInArticle';
 import {ql} from '@utils/QL';
 import {GenBreadcrumb} from '@utils/Breadcrumb';
 import {gen_metadata, JsonLd} from '@utils/Metadata';
-import {Breadcrumb} from '@common/Breadcrumb/Breadcrumb';
 import IconLeft from '@assets/icons/general/left.svg';
 
 type Props = {

@@ -7,8 +7,8 @@
 import * as config from '@watasuke.net/config/config';
 import * as css from './Footer.css';
 import child_process from 'child_process';
-import {SimpleInnerLinks} from '@common/SimpleInnerLinks/SimpleInnerLinks';
 import Link from 'next/link';
+import {SimpleInnerLinks} from '@common/SimpleInnerLinks/SimpleInnerLinks';
 import {ql} from '@utils/QL';
 import {social_links} from '@data/social_links';
 import FeedIcon from '@assets/icons/general/feed.svg';
