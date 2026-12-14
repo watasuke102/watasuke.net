@@ -31,7 +31,7 @@ export const welcome_area = style({
   gap: 4,
 });
 
-const hoverAnimationDuration = '.3s';
+const hoverAnimationDurationForColor = '.4s';
 const breakpoint = 'screen and (width < 430px)';
 export const links = style({
   display: 'grid',
@@ -76,12 +76,12 @@ export const links_item = style({
     height: '100%',
     padding: '4px 8px',
     backgroundColor: `${color.fg}`,
-    transition: `transform ${hoverAnimationDuration} ${easing.out_circ.cubic_bezier}`,
+    transition: `transform 0.8s ${easing.out_expo.cubic_bezier}`,
     transform: `${skew_func} scaleX(0)`,
     transformOrigin: 'right',
   },
   // base.css sets only color to a:hover.transition
-  transition: `color ${hoverAnimationDuration}, transform .1s ${easing.out_circ.cubic_bezier} !important`,
+  transition: `color ${hoverAnimationDurationForColor}, transform .45s ${easing.out_circ.cubic_bezier} !important`,
   '@media': {
     [breakpoint]: {
       textAlign: 'left',
@@ -89,10 +89,10 @@ export const links_item = style({
     '(hover: hover)': {
       ':hover': {
         color: color.bg,
-        transform: 'scale(0.97)',
+        transform: 'scale(0.975)',
       },
       ':active': {
-        transform: 'scale(0.94)',
+        transform: 'scale(0.950)',
       },
       selectors: {
         '&:hover::before': {
@@ -131,7 +131,7 @@ export const links_item_icon = style({
   zIndex: 4,
   width: '100%',
   height: '100%',
-  transition: `color ${hoverAnimationDuration}`,
+  transition: `color ${hoverAnimationDurationForColor}`,
   color: color.fg,
   '@media': {
     '(hover: hover)': {
