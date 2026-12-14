@@ -746,9 +746,13 @@ I talked what I do with my home server in the event "UNTIL. LT #0x0A", held by t
         body: ja
           ? `
 参加者同士で協力してCHI 2026の全論文を紹介する勉強会において、 "52. XR Selection" セクションを担当しました。
+
+[スライド](/slides#chi-seminar-2026)
 `
           : `
 I was in charge of the "52. XR Selection" section at the study seminar where participants collaboratively introduce all the papers presented at CHI 2026.
+
+[Slides](/slides#chi-seminar-2026)
 `,
       },
       {
