@@ -874,6 +874,26 @@ I talked about xR Spatial Workspace System "yabe". This system received **Minist
 - [Official Result Page](https://u22procon.com/result/)
           `,
       },
+      {
+        period: {
+          kind: 'day',
+          date: {month: 12, day: 20},
+        },
+        category: 'Talk',
+        title: ja ? 'UIST 勉強会 2026' : 'UIST Study Seminar 2026',
+        subtitle: '発表',
+        body: ja
+          ? `
+参加者同士で協力してUIST 2026の全論文を紹介する勉強会において、論文2本を紹介しました。
+
+[スライド](/slides#uist-seminar-2026)
+`
+          : `
+I talked about two papers in UIST 2026 at the study seminar where participants collaboratively introduce all the papers presented at UIST 2026.
+
+[Slides](/slides#uist-seminar-2026)
+`,
+      },
     ],
   };
 }
