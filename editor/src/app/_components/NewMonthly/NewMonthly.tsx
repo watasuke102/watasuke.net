@@ -16,10 +16,15 @@ import {Button} from '@common/Button/Button';
 import {Dialog} from '@common/Dialog/Dialog';
 import {getSdk} from '@utils/graphql';
 
-export function NewMonthly() {
+type Props = {
+  default_year: number;
+  default_month: number;
+};
+
+export function NewMonthly({default_year, default_month}: Props) {
   const [is_dialog_open, set_is_dialog_open] = React.useState(false);
-  const [month, set_month] = React.useState(String(new Date().getMonth() + 1));
-  const [year, set_year] = React.useState(String(new Date().getFullYear()));
+  const [month, set_month] = React.useState(String(default_month));
+  const [year, set_year] = React.useState(String(default_year));
   const router = useRouter();
 
   const new_monthly = React.useCallback(() => {

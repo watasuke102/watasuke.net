@@ -34,13 +34,32 @@ export default async function Top() {
       </>
     );
   }
+
+  const now = new Date();
+  const next = {year: now.getFullYear(), month: now.getMonth() + 1};
+  if (data.allMonthlies.length > 0) {
+    let latest = data.allMonthlies[0];
+    for (const e of data.allMonthlies) {
+      if (e.year * 12 + e.month > latest.year * 12 + latest.month) {
+        latest = e;
+      }
+    }
+    if (latest.month === 12) {
+      next.year = latest.year + 1;
+      next.month = 1;
+    } else {
+      next.year = latest.year;
+      next.month = latest.month + 1;
+    }
+  }
+
   return (
     <div className={css.container}>
       <h2 className={css.heading}>Sitedata</h2>
       <Link href='/editor/profile'>Edit profile</Link>
       <hr />
       <h2 className={css.heading}>Monthly</h2>
-      <NewMonthly />
+      <NewMonthly default_year={next.year} default_month={next.month} />
       <MonthliesTable monthlies={data.allMonthlies} />
       <h2 className={css.heading}>Article</h2>
       <NewArticle />
